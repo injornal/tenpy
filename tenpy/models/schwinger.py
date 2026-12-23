@@ -7,8 +7,8 @@ and strong interaction dynamics in a lattice gauge theory.
 """
 # Copyright (C) TeNPy Developers, Apache license
 
-from .model import CouplingMPOModel
 from ..networks.site import SpinHalfSite
+from .model import CouplingMPOModel
 
 __all__ = ['SchwingerModel']
 
